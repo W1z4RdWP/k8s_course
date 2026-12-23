@@ -1,0 +1,15 @@
+# Пример спецификации
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-service
+spec:
+  selector:
+    app: MyApp
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 9376
+
+# создать данный под с помощью kubectl create -f svc.yaml или командой 
+# kubectl expose deployment nginx-deployment --port 80 --target-port 9376
